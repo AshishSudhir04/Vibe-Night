@@ -57,6 +57,16 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Retro arcade colors
+        retro: {
+          cyan: "#00FFFF",
+          magenta: "#FF00FF",
+          yellow: "#FFFF00",
+          lime: "#00FF00",
+          pink: "#FF1493",
+          orange: "#FF6600",
+          purple: "#9D00FF",
+        },
       },
       borderRadius: {
         lg: "var(--radius)",
@@ -106,6 +116,40 @@ export default {
             backgroundPosition: "100% 50%",
           },
         },
+        "pixel-bounce": {
+          "0%, 100%": {
+            transform: "translateY(0px)",
+          },
+          "50%": {
+            transform: "translateY(-8px)",
+          },
+        },
+        "retro-blink": {
+          "0%, 49%": {
+            opacity: "1",
+          },
+          "50%, 100%": {
+            opacity: "0",
+          },
+        },
+        "crt-flicker": {
+          "0%, 100%": {
+            opacity: "1",
+            filter: "brightness(1)",
+          },
+          "50%": {
+            opacity: "0.95",
+            filter: "brightness(1.05)",
+          },
+        },
+        "scan-line": {
+          "0%": {
+            transform: "translateY(-100%)",
+          },
+          "100%": {
+            transform: "translateY(100%)",
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -113,6 +157,10 @@ export default {
         "pulse-glow": "pulse-glow 2s ease-in-out infinite",
         "fade-in": "fade-in 0.6s ease-out",
         "gradient-shift": "gradient-shift 3s ease infinite",
+        "pixel-bounce": "pixel-bounce 1s ease-in-out infinite",
+        "retro-blink": "retro-blink 1s step-end infinite",
+        "crt-flicker": "crt-flicker 0.1s infinite",
+        "scan-line": "scan-line 4s linear infinite",
       },
     },
   },
